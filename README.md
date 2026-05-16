@@ -18,4 +18,3 @@
 
   - Portfolio — [heyitsterence.dev](https://heyitsterence.dev)
   - LinkedIn — [linkedin.com/in/terencetayyy](https://linkedin.com/in/terencetayyy)
-  - Email — terencetay95@gmail.com
