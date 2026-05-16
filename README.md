@@ -1,6 +1,6 @@
 # Hi, I'm Terence!
 
-  Singapore-based product builder. Three years as a PM at Future Ready Academy — a Singapore edu-tech startup — shipping **curriculum products to end-to-end**, preceded by a year of backend engineering at Titansoft on a B2C gaming platform with **1M+ users**. PM who codes; usually the only technical person in customer meetings, scoping integrations live.
+  Singapore-based product builder. Three years as a PM at Future Ready Academy — a Singapore edu-tech startup — shipping **curriculum products end-to-end**, preceded by a year of backend engineering at Titansoft on a B2C gaming platform with **1M+ users**. PM who codes; usually the only technical person in customer meetings, scoping integrations live.
 
   Currently heads-down on side projects.
 
