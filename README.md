@@ -6,9 +6,7 @@
 
   ## Currently building
 
-  - **Caipng.ai** — vision-LLM that estimates calories and macros from a photo of Singapore mixed rice. Collected a custom dataset, trained the model, shipped end-to-end.
   - **Shade** — 3D web app visualising sunlight and shadow patterns on Singapore HDB units across the year. Uses 3D map rendering and solar-position math.
-  - **Knowledge Base** — personal knowledge wiki maintained by a Claude Code agent. Git-backed markdown; agentic search over RAG.
 
   ## Stack
 
